@@ -1,0 +1,54 @@
+/*CSS FOR COURSE.jsx*/
+/* For BlogCard styling */
+.blog-card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease-in-out;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Optional glow */
+.blog-card .card-title {
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.2);
+}
+
+/* Glassy effect class (reusable) */
+.glassy-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Custom styles for YouTube sidebar */
+.youtube-sidebar {
+  position: sticky;
+  top: 80px;
+  height: calc(100vh - 80px);
+  background-color: #f9f9f9;
+  padding: 1rem;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+  border-radius: 0.5rem;
+}
+
+.youtube-sidebar .form-control,
+.youtube-sidebar .form-select {
+  margin-bottom: 1rem;
+}
+
+.youtube-sidebar h5 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.youtube-sidebar .btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

@@ -1,0 +1,42 @@
+/* Primary Theme Colors */
+:root {
+  --primary-blue: #a1ccfd;   /* Login blue */
+  --primary-purple: #d8abff; /* Signup purple */
+  --primary-gradient: linear-gradient(135deg, var(--primary-blue), var(--primary-purple));
+}
+
+/* Navbar background */
+.custom-navbar {
+  background: var(--primary-gradient) !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  border-bottom: none;
+}
+
+/* Custom styles for Navbar links */
+.nav-hover {
+  position: relative;
+  color: #5e51cf;
+  font-weight: 500;
+  padding-bottom: 0.3rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-hover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: #5f8ada;
+  transition: width 0.3s ease-in-out;
+}
+
+.nav-hover:hover::after {
+  width: 100%;
+}
+
+.nav-hover.active-tab::after {
+  width: 100%;
+  background: rgb(196, 118, 199);
+}

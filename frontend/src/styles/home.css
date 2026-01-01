@@ -1,0 +1,92 @@
+/*CSS FOR HOME.jsx*/
+/* Custom styles for Hero section */
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+.glow-button:hover {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+/* Custom styles for course cards */
+.course-card {
+    transition: transform 0.3s ease-in-out, 
+    box-shadow 0.3s ease-in-out;
+    border: #0d6efd 1px solid;
+    border-radius: 8px;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Animated border effect */
+.animated-border {
+  position: relative;
+  padding: 2rem;
+  border-radius: 16px;
+  z-index: 1;
+  overflow: hidden;
+}
+
+/* Hover border effect */
+.hover-border {
+  position: relative;
+  padding: 2rem;
+  border: 10px solid transparent;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.hover-border:hover {
+  border-color: #00f6ff;
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+  transition: transform 0.3s ease;
+}
+
+/* Custom styles for buttons */
+button:hover svg {
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+}
+
+section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #ffffff22, #ffffff00);
+  z-index: 0;
+}
+
+/* Custom styles for instructor section */
+.instructor-img-wrapper {
+  transition: transform 0.4s ease;
+}
+
+.instructor-img-wrapper:hover .instructor-img {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.instructor-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+  border: 4px solid #5999be; /* Classy purple border */
+  padding: 2px;
+  background-color: #fff; /* Optional: subtle contrast behind image */
+}
+
+.social-hover {
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.social-hover:hover {
+  transform: translateY(-3px);
+  opacity: 0.95;
+}

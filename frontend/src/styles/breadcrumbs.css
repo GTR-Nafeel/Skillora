@@ -1,0 +1,38 @@
+/*CSS FOR BREADCRUMBS.jsx*/
+/* Custom styles for breadcrumbs */
+.breadcrumb-tabs-container {
+  background-color: #f8f9fa;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.breadcrumb-pill {
+  background-color: #ffffff;
+  color: #0d6efd;
+  border: 1px solid #dee2e6;
+  border-radius: 50rem; /* pill shape */
+  padding: 6px 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.breadcrumb-pill:hover:not(.active) {
+  background-color: #e9f2ff;
+  color: #00317a;
+  border-color: #b6d4fe;
+}
+
+.breadcrumb-pill.active {
+  background-color: #62a1ff;
+  color: #ffffff;
+  border-color: #0a58ca;
+  pointer-events: none;
+}
+
+.breadcrumb-icon {
+  color: #6c757d;
+}
